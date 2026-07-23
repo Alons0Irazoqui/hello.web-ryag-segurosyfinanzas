@@ -217,6 +217,17 @@ mob.querySelectorAll('a').forEach(function (a) {
 }());
 
 /* ═══════════════════════════════
+   BRAND LOGOS — fallback to text if image is missing
+   ═══════════════════════════════ */
+document.querySelectorAll('.brand-card-inner img').forEach(function (img) {
+  img.addEventListener('error', function () {
+    this.style.display = 'none';
+    var fb = this.nextElementSibling;
+    if (fb) fb.style.display = 'block';
+  });
+});
+
+/* ═══════════════════════════════
    SCROLL REVEAL
    ═══════════════════════════════ */
 (function () {
