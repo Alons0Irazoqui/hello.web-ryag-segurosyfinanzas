@@ -131,38 +131,6 @@ mob.querySelectorAll('a').forEach(function (a) {
 }());
 
 /* ═══════════════════════════════
-   HERO BG — Ken Burns + Parallax
-   ═══════════════════════════════ */
-(function () {
-  var heroBg  = document.querySelector('.hero-bg');
-  var heroEl  = document.getElementById('hero');
-  if (!heroBg || !heroEl) return;
-
-  var startTime = null;
-  var KB_DUR    = 24000; /* 24 s full cycle */
-
-  function animBg(ts) {
-    if (!startTime) startTime = ts;
-    var elapsed  = ts - startTime;
-
-    /* Ken Burns: oscillate scale 1.0 → 1.07 → 1.0 ... */
-    var kbPhase  = (elapsed % (KB_DUR * 2)) / KB_DUR;
-    if (kbPhase > 1) kbPhase = 2 - kbPhase;
-    var scale    = 1.0 + kbPhase * 0.07;
-
-    /* Parallax: slide bg up on scroll */
-    var scrollY  = window.scrollY;
-    var heroH    = heroEl.offsetHeight;
-    var parallax = scrollY < heroH ? scrollY * 0.38 : 0;
-
-    heroBg.style.transform = 'translateY(' + parallax + 'px) scale(' + scale + ')';
-    requestAnimationFrame(animBg);
-  }
-
-  requestAnimationFrame(animBg);
-}());
-
-/* ═══════════════════════════════
    HERO WORD CYCLE
    ═══════════════════════════════ */
 (function () {
