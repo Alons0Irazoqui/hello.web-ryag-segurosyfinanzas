@@ -686,6 +686,8 @@ nav.stuck .hamburger span { background: var(--navy); }
 .wib-l { font-size: 12px; color: rgba(255,255,255,.7); margin-top: 4px; }
 
 .why-content {}
+.why-eyebrow { font-size: 22px; letter-spacing: 1.5px; margin-bottom: 20px; }
+.why-sub { font-size: 20px; margin-bottom: 8px; max-width: 100%; }
 .benefit-list { display: flex; flex-direction: column; gap: 4px; margin-top: 36px; }
 .benefit {
   display: flex; gap: 18px; padding: 20px 18px;
@@ -832,8 +834,8 @@ nav.stuck .hamburger span { background: var(--navy); }
 .brands-note {
   text-align: center;
   margin-top: 44px;
-  font-size: 13px; font-weight: 500;
-  color: rgba(255,255,255,.22);
+  font-size: 14.5px; font-weight: 600;
+  color: rgba(255,255,255,.7);
   letter-spacing: .8px;
   display: flex; align-items: center; justify-content: center; gap: 12px;
 }
@@ -846,7 +848,7 @@ nav.stuck .hamburger span { background: var(--navy); }
 }
 .brands-legal {
   text-align: center; margin: 18px auto 0; max-width: 640px;
-  font-size: 11.5px; line-height: 1.6; color: rgba(255,255,255,.28);
+  font-size: 13px; line-height: 1.65; color: rgba(255,255,255,.58);
 }
 
 /* Responsive */
@@ -867,6 +869,21 @@ nav.stuck .hamburger span { background: var(--navy); }
    CONTACT
    ═══════════════════════════════ */
 #contact { background: var(--off); }
+
+.agent-welcome {
+  display: flex; align-items: center; gap: 28px;
+  background: var(--white); border: 1px solid var(--border); border-radius: 18px;
+  padding: 28px 34px; margin-bottom: 56px; box-shadow: var(--shadow-sm);
+}
+.agent-welcome-img { flex-shrink: 0; }
+.agent-welcome-img img {
+  width: 92px; height: 92px; border-radius: 50%; object-fit: cover;
+  border: 3px solid var(--blue-pale);
+}
+.agent-welcome-quote { font-size: 16px; color: var(--navy); line-height: 1.6; margin-bottom: 10px; font-style: italic; }
+.agent-welcome-name { font-family: var(--font-h); font-size: 14px; font-weight: 700; color: var(--blue); }
+.agent-welcome-tag { font-size: 12.5px; color: var(--gray-l); margin-top: 2px; }
+
 .contact-grid { display: grid; grid-template-columns: 1fr 1.18fr; gap: 80px; align-items: start; }
 .contact-info {}
 
@@ -1011,6 +1028,7 @@ footer { background: var(--navy); padding: 64px 0 28px; }
   .about-accent .a-num { font-size: 28px; }
   .frow { grid-template-columns: 1fr; }
   .form-wrap { padding: 28px 20px; }
+  .agent-welcome { flex-direction: column; text-align: center; padding: 28px 22px; }
   .foot-grid { grid-template-columns: 1fr; }
   .foot-bottom { flex-direction: column; text-align: center; }
   .wa-float { bottom: 20px; right: 20px; }
