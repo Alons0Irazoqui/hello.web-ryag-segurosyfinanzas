@@ -505,6 +505,24 @@ nav.stuck .hamburger span { background: var(--navy); }
 
 
 /* ═══════════════════════════════
+   WELCOME
+   ═══════════════════════════════ */
+#welcome { background: var(--white); }
+.welcome-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+
+.welcome-img-wrap { position: relative; }
+.welcome-img-main { border-radius: 16px; overflow: hidden; aspect-ratio: 4/5; }
+.welcome-img-main img { width: 100%; height: 100%; }
+
+.welcome-quote {
+  font-family: var(--font-h); font-size: clamp(24px, 2.6vw, 32px); font-weight: 700;
+  color: var(--navy); line-height: 1.35; font-style: italic; margin-bottom: 22px;
+}
+.welcome-name { font-family: var(--font-h); font-size: 17px; font-weight: 700; color: var(--blue); }
+.welcome-tag { font-size: 14px; color: var(--gray-l); margin-top: 4px; }
+
+
+/* ═══════════════════════════════
    ABOUT
    ═══════════════════════════════ */
 #about { background: var(--white); }
@@ -870,20 +888,6 @@ nav.stuck .hamburger span { background: var(--navy); }
    ═══════════════════════════════ */
 #contact { background: var(--off); }
 
-.agent-welcome {
-  display: flex; align-items: center; gap: 28px;
-  background: var(--white); border: 1px solid var(--border); border-radius: 18px;
-  padding: 28px 34px; margin-bottom: 56px; box-shadow: var(--shadow-sm);
-}
-.agent-welcome-img { flex-shrink: 0; }
-.agent-welcome-img img {
-  width: 92px; height: 92px; border-radius: 50%; object-fit: cover;
-  border: 3px solid var(--blue-pale);
-}
-.agent-welcome-quote { font-size: 16px; color: var(--navy); line-height: 1.6; margin-bottom: 10px; font-style: italic; }
-.agent-welcome-name { font-family: var(--font-h); font-size: 14px; font-weight: 700; color: var(--blue); }
-.agent-welcome-tag { font-size: 12.5px; color: var(--gray-l); margin-top: 2px; }
-
 .contact-grid { display: grid; grid-template-columns: 1fr 1.18fr; gap: 80px; align-items: start; }
 .contact-info {}
 
@@ -996,7 +1000,7 @@ footer { background: var(--navy); padding: 64px 0 28px; }
    RESPONSIVE
    ═══════════════════════════════ */
 @media (max-width: 1024px) {
-  .about-grid, .why-grid, .contact-grid, .prod-header { grid-template-columns: 1fr; gap: 48px; }
+  .welcome-grid, .about-grid, .why-grid, .contact-grid, .prod-header { grid-template-columns: 1fr; gap: 48px; }
   .prod-header-img { order: -1; max-width: 380px; }
   .about-accent { right: auto; left: 24px; }
   .why-img-badge { left: 16px; top: 16px; }
